@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elva — Every stage, one app</title>
+<meta name="description" content="Elva is a women's health app covering cycle tracking, pregnancy, menopause, mood, nutrition and more — all in one place.">
+<style>
+  :root{
+    --green:#056650; --teal:#53c2c9; --teal2:#87c9de; --cream:#eee1da;
+    --cream2:#eddcd2; --coral:#f6bd9b; --coral2:#e09280; --ink:#1b2b26;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    color:var(--ink); background:linear-gradient(160deg,var(--cream) 0%,var(--teal2) 55%,var(--coral) 100%);
+    background-attachment:fixed;
+  }
+  h1,h2,h3{ font-family:Georgia,"Times New Roman",serif; color:var(--green); margin:0 0 .4em; }
+  a{ color:var(--green); }
+  .wrap{ max-width:960px; margin:0 auto; padding:0 24px; }
+  header.hero{ padding:96px 0 64px; text-align:center; }
+  header.hero h1{ font-size:clamp(2.4rem,6vw,3.6rem); }
+  header.hero p{ font-size:1.15rem; color:#3a473f; max-width:560px; margin:0 auto; }
+  .badge-row{ margin-top:28px; }
+  .btn{
+    display:inline-block; background:var(--green); color:#fff !important; text-decoration:none;
+    font-weight:700; padding:14px 30px; border-radius:999px; box-shadow:0 8px 20px rgba(5,102,80,.25);
+  }
+  .btn.secondary{ background:#fff; color:var(--green) !important; border:1.5px solid var(--green); box-shadow:none; }
+  section{ padding:56px 0; }
+  .card-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
+  .card{
+    background:rgba(255,255,255,.72); border:1px solid rgba(255,255,255,.6); border-radius:22px;
+    padding:22px; backdrop-filter: blur(6px);
+  }
+  .card h3{ font-size:1.05rem; margin-bottom:6px; }
+  .card p{ margin:0; font-size:.92rem; color:#3a473f; }
+  .privacy-strip{
+    background:rgba(255,255,255,.55); border-radius:26px; padding:36px; text-align:center; margin-top:20px;
+  }
+  footer{ padding:40px 0 60px; text-align:center; font-size:.85rem; color:#3a473f; }
+  footer a{ margin:0 10px; }
+  .pill-list{ display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-top:18px; }
+  .pill{
+    background:rgba(255,255,255,.65); border-radius:999px; padding:6px 14px; font-size:.82rem; font-weight:600; color:var(--green);
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Every stage, one app</h1>
+    <p>Cycle, pregnancy, menopause, mood, nutrition, medication and more — the modules that would otherwise mean ten different apps, in one private, ad-supported-free space.</p>
+    <div class="badge-row">
+      <a class="btn" href="https://apps.apple.com/">Download on the App Store</a>
+    </div>
+    <div class="pill-list">
+      <span class="pill">Cycle Tracking</span>
+      <span class="pill">Pregnancy</span>
+      <span class="pill">Menopause &amp; Perimenopause</span>
+      <span class="pill">Mood &amp; Sleep</span>
+      <span class="pill">Nutrition</span>
+      <span class="pill">Medication</span>
+      <span class="pill">Conception</span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2 style="text-align:center;margin-bottom:32px;">Built around your whole picture</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>🌸 Reproductive health</h3>
+        <p>Cycle tracking, ovulation testing, PMS patterns and daily symptom logging in one connected timeline.</p>
+      </div>
+      <div class="card">
+        <h3>🤰 Pregnancy &amp; Conception</h3>
+        <p>Week-by-week development, fertile window tracking, treatment cycle logging and appointment reminders.</p>
+      </div>
+      <div class="card">
+        <h3>🍂 Menopause &amp; Perimenopause</h3>
+        <p>Hot flash tracking, MRS rating scale, and cycle-variability staging that follows clinical criteria.</p>
+      </div>
+      <div class="card">
+        <h3>🧘 Mind &amp; sleep</h3>
+        <p>Mood check-ins, sleep diaries with HealthKit import, and cross-module correlations that surface real patterns.</p>
+      </div>
+      <div class="card">
+        <h3>🥗 Nutrition &amp; activity</h3>
+        <p>Meal logging, barcode scanning, hydration tracking and step counts — matched to where you are in your cycle.</p>
+      </div>
+      <div class="card">
+        <h3>💊 Medical &amp; medication</h3>
+        <p>Dose reminders, refill alerts and PDF reports you can hand straight to your doctor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="privacy-strip">
+      <h2>Private by design</h2>
+      <p style="max-width:520px;margin:0 auto;color:#3a473f;">
+        Your health data lives in your own iCloud account, not on our servers. Insights are drawn only from
+        your own logs — never shared, never sold.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><strong>Elva</strong> — every stage, one app.</div>
+    <div style="margin-top:10px;">
+      <a href="./support.html">Support</a> · <a href="./privacy.html">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
