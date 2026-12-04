@@ -29,77 +29,46 @@
 <body>
 <div class="wrap">
   <h1 style="text-align:center;">Privacy Policy</h1>
-  <p class="updated">Last updated: August 8, 2026</p>
+  <p class="updated">Last updated: December 4, 2026</p>
 
   <div class="panel">
-    <p>Elva ("we", "our", "the app") is a personal health-tracking app covering menstrual cycle, pregnancy,
-    menopause, mood, nutrition, activity and related wellness modules. This policy explains what data Elva
-    collects, how it is stored, and the choices you have. Elva is not a medical device and does not provide
-    medical diagnosis.</p>
+    <p>Elva ("we", "our", "the app") is a personal health-tracking app. This policy explains what data Elva handles, where it goes, and your choices. Elva is not a medical device and does not provide medical diagnosis.</p>
 
-    <h2>1. Where your health data lives</h2>
-    <p>Everything you log in Elva — cycle entries, symptoms, mood, sleep, nutrition, medication, and every
-    other health module — is stored in your own private iCloud account using Apple's CloudKit framework.
-    We do not operate a server that stores your personal health logs, and we cannot see your health data.
-    Sync between your own devices happens through your iCloud account, governed by Apple's own privacy
-    practices.</p>
+    <h2>1. Your health entries</h2>
+    <p>Your entries are stored on your device and, when iCloud backup is on, in your own private iCloud account through Apple's CloudKit framework. We cannot see them.</p>
 
     <h2>2. Apple Health (HealthKit)</h2>
-    <p>With your permission, Elva reads data such as steps, heart rate, sleep, weight, and cycle-related
-    samples from Apple Health to auto-fill logs and enrich insights, and may write data you log in Elva back
-    to Apple Health. You control this access at any time in iOS Settings → Privacy &amp; Security → Health →
-    Elva.</p>
+    <p>With your permission, Elva reads data from Apple Health and may write data you log in Elva back to it. You control this in iOS Settings.</p>
 
-    <h2>3. Account &amp; authentication</h2>
-    <p>Elva uses Firebase Authentication to manage your account (for example, sign-in and the community
-    forum feature, where available). Firebase is operated by Google and processes account identifiers under
-    its own privacy terms. We do not use your account identity to link back to the health data stored in
-    your iCloud account.</p>
+    <h2>3. Account</h2>
+    <p>You sign in with Apple. Google's Firebase Authentication processes your account identifier and the name and email address Apple shares (which may be a private relay address).</p>
 
-    <h2>4. AI Analysis</h2>
-    <p>Modules that offer an "AI Analysis" tab send a summary of your own recent logs to a third-party AI
-    provider (Google's Gemini API) to generate a personalized, non-diagnostic insight. This happens only
-    when you open that tab, and only a summary — not your full history — is sent. AI Analysis is optional
-    and can simply be left unopened.</p>
+    <h2>4. Step and water leaderboards (optional)</h2>
+    <p>The leaderboards are off by default. If you join one, your name, account identifier, friend code, friend list and that day's totals (steps, distance, calories and activity score, or water amount) are stored with Google Firebase, and your name and totals are shown to other Elva users. Leaving a leaderboard or deleting your account sends a request to remove this data.</p>
 
-    <h2>5. Smart device connections</h2>
-    <p>If you choose to connect a third-party smart device or wearable, Elva uses a Firebase Cloud Function
-    to handle the OAuth connection on your behalf. You can disconnect any linked device at any time from
-    Profile → Connected Devices.</p>
+    <h2>5. Food search and barcodes</h2>
+    <p>Your search words or the scanned barcode number are sent to Open Food Facts (openfoodfacts.org) to look up the product.</p>
 
-    <h2>6. Location &amp; weather</h2>
-    <p>If you grant location permission, Elva uses Apple's WeatherKit to adjust hydration recommendations
-    for local weather. Location is used only for this calculation and is not stored on any server we
-    operate.</p>
+    <h2>6. Location and weather</h2>
+    <p>With your permission, Elva uses your location with Apple's WeatherKit to adjust the water goal, and to record activity routes. Routes are kept with your health entries.</p>
 
-    <h2>7. Advertising</h2>
-    <p>Free-tier usage may show ads served through Google AdMob. Premium subscribers do not see ads.
-    AdMob's own data practices apply to ad delivery; Elva does not share your health logs with any
-    advertising network.</p>
+    <h2>7. Microphone</h2>
+    <p>If you use sleep sound monitoring, Elva measures the sound level on your device and notes the times of loud sounds. The temporary recording is deleted when you stop monitoring and is not sent to us.</p>
 
-    <h2>8. Subscriptions &amp; payment</h2>
-    <p>Subscriptions are billed and managed entirely by Apple through the App Store. Elva never receives or
-    stores your payment card details.</p>
+    <h2>8. App Lock</h2>
+    <p>Face ID and Touch ID are handled by iOS. No biometric data reaches Elva.</p>
 
-    <h2>9. App Lock</h2>
-    <p>If you enable Face ID/Touch ID app lock, authentication is handled entirely on-device through Apple's
-    LocalAuthentication framework. No biometric data ever leaves your device or reaches Elva.</p>
+    <h2>9. Advertising and sale of data</h2>
+    <p>Elva shows no ads, does not sell your data and does not track you across other apps. This version has no purchases.</p>
 
     <h2>10. Your choices</h2>
-    <ul>
-      <li>Turn any health module off at any time from the Health tab — its data stops syncing to widgets and Watch.</li>
-      <li>Delete your account and associated data from Profile → Account → Delete Account.</li>
-      <li>Revoke HealthKit, location, or notification permissions at any time in iOS Settings.</li>
-      <li>Disconnect any linked smart device from Profile → Connected Devices.</li>
-    </ul>
+    <p>You can leave a leaderboard at any time, revoke permissions in iOS Settings, or delete your account from Profile &rarr; Delete Account.</p>
 
     <h2>11. Children's privacy</h2>
-    <p>Elva is not directed at children under 13, and we do not knowingly collect data from children under
-    13.</p>
+    <p>Elva is not directed at children under 13, and we do not knowingly collect data from children under 13.</p>
 
     <h2>12. Changes to this policy</h2>
-    <p>If this policy changes in a material way, we will update the "Last updated" date above and, where
-    appropriate, notify you in the app.</p>
+    <p>If this policy changes in a material way, we will update the "Last updated" date above.</p>
 
     <h2>13. Contact</h2>
     <p>Questions about this policy or your data can be sent to
